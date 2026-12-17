@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+groq>=0.9
+faiss-cpu>=1.8.0
+fastembed>=0.3.0
+pdfplumber>=0.11
+numpy>=1.26
