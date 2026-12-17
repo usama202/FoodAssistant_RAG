@@ -33,7 +33,7 @@ from pydantic import BaseModel
 # --------------------------------------------------------------------------- #
 BASE_DIR = Path(__file__).resolve().parent
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 EMBED_MODEL = os.getenv("EMBED_MODEL", "BAAI/bge-small-en-v1.5")  # ~130 MB, 384-dim
 PDF_PATH = os.getenv("PDF_PATH", "")  # optional explicit path
 PDF_URL = os.getenv(
